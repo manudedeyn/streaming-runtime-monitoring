@@ -1,0 +1,39 @@
+# Build outputs
+build/
+
+# .NET build artifacts
+dotnet/obj/
+dotnet/bin/
+dotnet/publish/
+dotnet/publish_out/
+dotnet/deploy.zip
+
+# MSVC intermediates that land outside build/
+*.obj
+*.pdb
+*.exp
+*.lib
+!dotnet/**/*.lib
+
+# Local settings (may contain secrets)
+dotnet/local.settings.json
+
+# Claude Code per-project settings (machine-local)
+.claude/
+
+# Visual Studio user state
+*.suo
+*.user
+.vs/
+
+# LaTeX intermediates (PDFs are committed; everything else is generated)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS cruft
+.DS_Store

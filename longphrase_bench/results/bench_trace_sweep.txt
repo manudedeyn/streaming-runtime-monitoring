@@ -1,0 +1,27 @@
+=== Distributed-trace long-phrase sweep (~100000 events/point) ===
+trace: TRACE_START + (N-2) child spans + TRACE_END  (left-recursive spans, shallow stack)
+
+mode=incremental   N=10   traces=10000  events=100000    throughput=   1489625 ev/s  per_event=   0.671 us  us_per_trace=     6.713  pushes=100000     mult=  1.00x  snaps=10000/10000  peak_rss=1.5 MB
+mode=stock_reparse N=10   traces=10000  events=100000    throughput=   4606809 ev/s  per_event=   0.217 us  us_per_trace=     2.171  pushes=650000     mult=  6.50x  snaps=10000/10000  peak_rss=1.4 MB
+
+mode=incremental   N=20   traces=5000   events=100000    throughput=   1770726 ev/s  per_event=   0.565 us  us_per_trace=    11.295  pushes=100000     mult=  1.00x  snaps=5000/5000  peak_rss=1.5 MB
+mode=stock_reparse N=20   traces=5000   events=100000    throughput=   4265848 ev/s  per_event=   0.234 us  us_per_trace=     4.688  pushes=1150000    mult= 11.50x  snaps=5000/5000  peak_rss=1.4 MB
+
+mode=incremental   N=50   traces=2000   events=100000    throughput=   2257744 ev/s  per_event=   0.443 us  us_per_trace=    22.146  pushes=100000     mult=  1.00x  snaps=2000/2000  peak_rss=1.5 MB
+mode=stock_reparse N=50   traces=2000   events=100000    throughput=   1895986 ev/s  per_event=   0.527 us  us_per_trace=    26.372  pushes=2650000    mult= 26.50x  snaps=2000/2000  peak_rss=1.4 MB
+
+mode=incremental   N=100  traces=1000   events=100000    throughput=   2219657 ev/s  per_event=   0.451 us  us_per_trace=    45.052  pushes=100000     mult=  1.00x  snaps=1000/1000  peak_rss=1.5 MB
+mode=stock_reparse N=100  traces=1000   events=100000    throughput=    972035 ev/s  per_event=   1.029 us  us_per_trace=   102.877  pushes=5150000    mult= 51.50x  snaps=1000/1000  peak_rss=1.4 MB
+
+mode=incremental   N=200  traces=500    events=100000    throughput=   2195486 ev/s  per_event=   0.455 us  us_per_trace=    91.096  pushes=100000     mult=  1.00x  snaps=500/500  peak_rss=1.5 MB
+mode=stock_reparse N=200  traces=500    events=100000    throughput=    489311 ev/s  per_event=   2.044 us  us_per_trace=   408.738  pushes=10150000   mult=101.50x  snaps=500/500  peak_rss=1.4 MB
+
+mode=incremental   N=400  traces=250    events=100000    throughput=   2250276 ev/s  per_event=   0.444 us  us_per_trace=   177.756  pushes=100000     mult=  1.00x  snaps=250/250  peak_rss=1.5 MB
+mode=stock_reparse N=400  traces=250    events=100000    throughput=    247060 ev/s  per_event=   4.048 us  us_per_trace=  1619.040  pushes=20150000   mult=201.50x  snaps=250/250  peak_rss=1.4 MB
+
+mode=incremental   N=800  traces=125    events=100000    throughput=   2193560 ev/s  per_event=   0.456 us  us_per_trace=   364.704  pushes=100000     mult=  1.00x  snaps=125/125  peak_rss=1.5 MB
+mode=stock_reparse N=800  traces=125    events=100000    throughput=    123509 ev/s  per_event=   8.097 us  us_per_trace=  6477.280  pushes=40150000   mult=401.50x  snaps=125/125  peak_rss=1.4 MB
+
+mode=incremental   N=1000 traces=100    events=100000    throughput=   2191589 ev/s  per_event=   0.456 us  us_per_trace=   456.290  pushes=100000     mult=  1.00x  snaps=100/100  peak_rss=1.5 MB
+mode=stock_reparse N=1000 traces=100    events=100000    throughput=     98864 ev/s  per_event=  10.115 us  us_per_trace= 10114.940  pushes=50150000   mult=501.50x  snaps=100/100  peak_rss=1.4 MB
+

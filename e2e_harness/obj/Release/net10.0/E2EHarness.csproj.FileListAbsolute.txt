@@ -1,0 +1,16 @@
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/bin/Release/net10.0/libstream_monitor.dylib
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/bin/Release/net10.0/e2e_harness
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/bin/Release/net10.0/e2e_harness.deps.json
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/bin/Release/net10.0/e2e_harness.runtimeconfig.json
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/bin/Release/net10.0/e2e_harness.dll
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/bin/Release/net10.0/e2e_harness.pdb
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/E2EHarness.GeneratedMSBuildEditorConfig.editorconfig
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/E2EHarness.AssemblyInfoInputs.cache
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/E2EHarness.AssemblyInfo.cs
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/E2EHarness.csproj.CoreCompileInputs.cache
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/E2EHarness.sourcelink.json
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/e2e_harness.dll
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/refint/e2e_harness.dll
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/e2e_harness.pdb
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/E2EHarness.genruntimeconfig.cache
+/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/obj/Release/net10.0/ref/e2e_harness.dll

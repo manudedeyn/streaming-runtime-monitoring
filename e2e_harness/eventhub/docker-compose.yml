@@ -1,0 +1,32 @@
+# Local Azure Event Hubs emulator + Azurite backing store.
+# Speaks the same AMQP protocol as cloud Event Hubs, so the real
+# Azure.Messaging.EventHubs SDK and partition-key ordering are exercised.
+#
+#   docker compose up -d        # start emulator + azurite
+#   docker compose down         # stop
+#
+# Emulator connection string (UseDevelopmentEmulator=true):
+#   Endpoint=sb://localhost;SharedAccessKeyName=RootManageSharedAccessKey;\
+#   SharedAccessKey=SAS_KEY_VALUE;UseDevelopmentEmulator=true;
+services:
+  emulator:
+    image: mcr.microsoft.com/azure-messaging/eventhubs-emulator:latest
+    container_name: eventhubs-emulator
+    volumes:
+      - "./Config.json:/Eventhubs_Emulator/ConfigFiles/Config.json"
+    ports:
+      - "5672:5672"
+      - "9354:9354"
+    environment:
+      BLOB_SERVER: azurite
+      METADATA_SERVER: azurite
+      ACCEPT_EULA: "Y"
+    depends_on:
+      - azurite
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    container_name: azurite
+    ports:
+      - "10000:10000"
+      - "10001:10001"
+      - "10002:10002"

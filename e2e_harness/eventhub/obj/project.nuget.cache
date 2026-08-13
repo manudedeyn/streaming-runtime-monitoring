@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "UvqBp5hT6KA=",
+  "success": true,
+  "projectFilePath": "/Users/manudedeyn/Projects/incremental-bison-test/e2e_harness/eventhub/EventHubE2E.csproj",
+  "expectedPackageFiles": [
+    "/Users/manudedeyn/.nuget/packages/azure.core/1.41.0/azure.core.1.41.0.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/azure.core.amqp/1.3.1/azure.core.amqp.1.3.1.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/azure.messaging.eventhubs/5.11.5/azure.messaging.eventhubs.5.11.5.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/microsoft.azure.amqp/2.6.7/microsoft.azure.amqp.2.6.7.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/microsoft.bcl.asyncinterfaces/1.1.1/microsoft.bcl.asyncinterfaces.1.1.1.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/system.clientmodel/1.0.0/system.clientmodel.1.0.0.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/system.memory.data/1.0.2/system.memory.data.1.0.2.nupkg.sha512",
+    "/Users/manudedeyn/.nuget/packages/system.reflection.typeextensions/4.7.0/system.reflection.typeextensions.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}

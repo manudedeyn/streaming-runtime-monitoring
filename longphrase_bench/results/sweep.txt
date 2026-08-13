@@ -1,0 +1,24 @@
+=== Long-phrase reparse-cost sweep (target ~100000 events per point) ===
+grammar: SESSION_START ACTION*(N-2) SESSION_END  (left-recursive, shallow stack)
+
+mode=incremental   N=10   phrases=10000  events=100000    throughput=   3127835 ev/s  per_event=   0.320 us  pushes=100000     mult=  1.00x  snaps=10000/10000  peak_rss=1.4 MB
+mode=stock_reparse N=10   phrases=10000  events=100000    throughput=   8123477 ev/s  per_event=   0.123 us  pushes=650000     mult=  6.50x  snaps=10000/10000  peak_rss=1.4 MB
+
+mode=incremental   N=20   phrases=5000   events=100000    throughput=   3988195 ev/s  per_event=   0.251 us  pushes=100000     mult=  1.00x  snaps=5000/5000  peak_rss=1.4 MB
+mode=stock_reparse N=20   phrases=5000   events=100000    throughput=   8787346 ev/s  per_event=   0.114 us  pushes=1150000    mult= 11.50x  snaps=5000/5000  peak_rss=1.4 MB
+
+mode=incremental   N=50   phrases=2000   events=100000    throughput=   5279552 ev/s  per_event=   0.189 us  pushes=100000     mult=  1.00x  snaps=2000/2000  peak_rss=1.4 MB
+mode=stock_reparse N=50   phrases=2000   events=100000    throughput=   4965490 ev/s  per_event=   0.201 us  pushes=2650000    mult= 26.50x  snaps=2000/2000  peak_rss=1.4 MB
+
+mode=incremental   N=100  phrases=1000   events=100000    throughput=   5795086 ev/s  per_event=   0.173 us  pushes=100000     mult=  1.00x  snaps=1000/1000  peak_rss=1.4 MB
+mode=stock_reparse N=100  phrases=1000   events=100000    throughput=   2868864 ev/s  per_event=   0.349 us  pushes=5150000    mult= 51.50x  snaps=1000/1000  peak_rss=1.4 MB
+
+mode=incremental   N=200  phrases=500    events=100000    throughput=   5741517 ev/s  per_event=   0.174 us  pushes=100000     mult=  1.00x  snaps=500/500  peak_rss=1.4 MB
+mode=stock_reparse N=200  phrases=500    events=100000    throughput=   1481855 ev/s  per_event=   0.675 us  pushes=10150000   mult=101.50x  snaps=500/500  peak_rss=1.4 MB
+
+mode=incremental   N=400  phrases=250    events=100000    throughput=   6016123 ev/s  per_event=   0.166 us  pushes=100000     mult=  1.00x  snaps=250/250  peak_rss=1.4 MB
+mode=stock_reparse N=400  phrases=250    events=100000    throughput=    748313 ev/s  per_event=   1.336 us  pushes=20150000   mult=201.50x  snaps=250/250  peak_rss=1.4 MB
+
+mode=incremental   N=800  phrases=125    events=100000    throughput=   5818013 ev/s  per_event=   0.172 us  pushes=100000     mult=  1.00x  snaps=125/125  peak_rss=1.4 MB
+mode=stock_reparse N=800  phrases=125    events=100000    throughput=    379716 ev/s  per_event=   2.634 us  pushes=40150000   mult=401.50x  snaps=125/125  peak_rss=1.4 MB
+
